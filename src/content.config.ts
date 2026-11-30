@@ -25,12 +25,24 @@ const notes = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/notes' }),
   schema: z.object({
     title: z.string(),
-    summary: z.string(),
-    category: z.string().default('技术笔记'),
+    summary: z
+      .string()
+      .nullish()
+      .transform((v) => v ?? ''),
+    category: z
+      .string()
+      .nullish()
+      .transform((v) => v || '技术笔记'),
     date: z.coerce.date(),
-    updated: z.coerce.date().optional(),
-    tags: z.array(z.string()).default([]),
-    draft: z.boolean().default(false),
+    updated: z.coerce.date().nullish(),
+    tags: z
+      .union([z.array(z.string()), z.string()])
+      .nullish()
+      .transform((v) => (Array.isArray(v) ? v : v ? [v] : [])),
+    draft: z
+      .boolean()
+      .nullish()
+      .transform((v) => v ?? false),
   }),
 });
 
