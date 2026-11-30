@@ -1,6 +1,6 @@
 ---
 title: C#入门1
-summary: 能找到工作吗？
+summary: 第一篇C#文章
 category: C#
 date: 2026-11-27
 tags:
