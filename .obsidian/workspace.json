@@ -11,12 +11,14 @@
             "id": "d3be9734b8351193",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "src/content/notes/image/Pasted image 20261125095826.png"
+                "file": "src/content/notes/Csharp.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "Pasted image 20261125095826"
+              "icon": "lucide-file",
+              "title": "Csharp"
             }
           }
         ]
@@ -159,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "src/content/notes/LearnOpenGL入门3三角形.md",
+                "file": "src/content/notes/Csharp.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -173,8 +175,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -189,13 +190,15 @@
   },
   "active": "d3be9734b8351193",
   "lastOpenFiles": [
-    "src/content/notes/image/Pasted image 20261125143122.png",
-    "src/content/notes/image/Pasted image 20261125095826.png",
-    "src/content/notes/LearnOpenGL入门3三角形.md",
-    "src/content/notes/LearnOpenGL入门2创建窗口.md",
-    "src/content/notes/LearnOpenGL入门1.md",
     "2026-11-24.md",
+    "src/content/notes/Csharp.md",
     "README.md",
+    "src/content/notes/LearnOpenGL入门3三角形.md",
+    "Pasted image 20261125202828.png",
+    "src/content/notes/image/Pasted image 20261125095826.png",
+    "src/content/notes/LearnOpenGL入门2创建窗口.md",
+    "src/content/notes/image/Pasted image 20261125143122.png",
+    "src/content/notes/LearnOpenGL入门1.md",
     "src/content/notes/image",
     "dist/works/index.html",
     "dist/works",
