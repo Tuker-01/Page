@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "src/content/notes/Csharp.md",
+                "file": "src/content/notes/Csharp1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Csharp"
+              "title": "Csharp1"
             }
           }
         ]
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "src/content/notes/Csharp.md",
+                "file": "src/content/notes/Csharp1.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,8 +190,25 @@
   },
   "active": "d3be9734b8351193",
   "lastOpenFiles": [
-    "dist/_astro/Pasted image 20261125202828.BDbgZomR_Wqm9c.webp",
-    "dist/_astro/Pasted image 20261125143122.La_D10wp_1NVowS.webp",
+    "src/content/notes/Csharp.md",
+    "README.md",
+    "src/content/notes/布料着色器.md",
+    "src/content/notes/image/Pasted image 20261203111930.png",
+    "src/content/notes/image/Pasted image 20261203115826.png",
+    "2026-12-24.md",
+    "src/content/notes/PBR基础.md",
+    "src/content/notes/LearnOpenGL入门3三角形.md",
+    "src/content/notes/LearnOpenGL入门2创建窗口.md",
+    "src/content/notes/LearnOpenGL入门1.md",
+    "src/content/notes/image/Pasted image 20261203111918.png",
+    "src/content/notes/image/Pasted image 20261203111831.png",
+    "src/content/notes/image/Pasted image 20261203111824.png",
+    "src/content/notes/image/Pasted image 20261125095826.png",
+    "src/content/notes/image/Pasted image 20261125143122.png",
+    "src/content/notes/image/Pasted image 20261203111348.png",
+    "src/content/notes/image/Pasted image 20261203111756.png",
+    "src/content/notes/Csharp1.md",
+    "Pasted image 20261203111730.png",
     "dist/notes/learnopengl入门1/index.html",
     "dist/notes/learnopengl入门1",
     "dist/notes/learnopengl入门2创建窗口/index.html",
@@ -202,14 +219,6 @@
     "dist/notes/csharp",
     "dist/chunks/astro/server_BgfIN4rX.mjs",
     "dist/chunks/_astro_data-layer-content_DaWcW5rA.mjs",
-    "2026-11-24.md",
-    "src/content/notes/Csharp.md",
-    "README.md",
-    "src/content/notes/LearnOpenGL入门3三角形.md",
-    "Pasted image 20261125202828.png",
-    "src/content/notes/image/Pasted image 20261125095826.png",
-    "src/content/notes/LearnOpenGL入门2创建窗口.md",
-    "src/content/notes/image/Pasted image 20261125143122.png",
-    "src/content/notes/LearnOpenGL入门1.md"
+    "2026-11-24.md"
   ]
 }

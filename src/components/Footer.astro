@@ -1,6 +1,10 @@
 ---
 import { SITE } from '../config/site';
 const year = new Date().getFullYear();
+// QQ 邮箱网页版写信页，自动预填收件人；未登录时会先跳转登录
+const qqMailUrl = `https://mail.qq.com/cgi-bin/frame_html?rtauth=1&url=${encodeURIComponent(
+  `/cgi-bin/compose?to=${SITE.social.email}`
+)}`;
 ---
 
 <footer class="site-footer">
@@ -15,7 +19,7 @@ const year = new Date().getFullYear();
       {SITE.social.github && <a href={SITE.social.github} target="_blank" rel="noreferrer">GitHub</a>}
       {SITE.social.artstation && <a href={SITE.social.artstation} target="_blank" rel="noreferrer">ArtStation</a>}
       {SITE.social.bilibili && <a href={SITE.social.bilibili} target="_blank" rel="noreferrer">Bilibili</a>}
-      {SITE.social.email && <a href={`mailto:${SITE.social.email}`}>Email</a>}
+      {SITE.social.email && <a href={qqMailUrl} target="_blank" rel="noreferrer">Email</a>}
     </div>
   </div>
 </footer>

@@ -1,7 +1,7 @@
 ---
 title: LearnOpenGL入门2创建窗口
 summary: 创建窗口
-category: LearnOpenGL
+category: OpenGL
 date: 2026-11-25
 tags:
   - OpenGL
